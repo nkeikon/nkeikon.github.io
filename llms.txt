@@ -22,11 +22,13 @@ women in machine learning for Earth observation (ML4EO) in 2021.
 - [LinkedIn](https://www.linkedin.com/in/keiko-nomura-0231891/)
 - [GitHub](https://github.com/nkeikon)
 - [Google Developer Expert directory](https://g.dev/keiko)
+- [Wikidata](https://www.wikidata.org/wiki/Q92647911)
+- [OpenAlex](https://openalex.org/A5044347223)
 
 ## Career
 
-- NASA Ames Research Center, NASA Earth eXchange (NEX), 2024–present; Co-Lead of the Biodiversity and Ecological Conservation (BDEC) Virtual Center
-- Climate Engine (climate tech), 2021–2024 — VP of Science Applications; built biodiversity and climate/asset risk models for the finance, retail, and infrastructure sectors
+- NASA Ames Research Center, NASA Earth eXchange (NEX), 2024–present; Principal investigator (PI) for NEX-GeoSI (geospatial superintelligence) and industry engagement lead; Co-Lead of the NASA Collaborative for Biodiversity Conservation. NASA Ames Star of the Month (Earth Science), September 2026
+- Climate Engine (climate tech), 2021–2024 — VP of Science and Technology; built biodiversity and climate/asset risk models for the finance, retail, and infrastructure sectors
 - Space Intelligence Ltd., 2019–2021
 - University of Edinburgh — PhD, Geography / Remote Sensing (School of GeoSciences), 2016–2019
 - UN Environment (UNEP), Asia and the Pacific, 2014–2016
@@ -44,6 +46,15 @@ women in machine learning for Earth observation (ML4EO) in 2021.
 - Nomura, K., Mitchard, E. T., Patenaude, G., Bastide, J., Oswald, P., & Nwe, T. (2019). "Oil palm concessions in southern Myanmar consist mostly of unconverted forest." *Scientific Reports*.
 - Nomura, K., Mitchard, E. T., Bowers, S. J., & Patenaude, G. (2019). "Missed carbon emissions from forests: comparing countries' estimates submitted to UNFCCC to biophysical estimates." *Environmental Research Letters*.
 - Nomura, K., & Mitchard, E. (2018). "More Than Meets the Eye: Using Sentinel-2 to Map Small Plantations in Complex Forest Landscapes." *Remote Sensing*.
+
+## AGU abstracts (complete list, 2021–2026)
+
+- Shinde, R., Wang, W., Flores Anderson, A. I., Freitag, B., Herndon, K. E., Cherrington, E. A., Nomura, K., Oduor, P., & Johnson, M. S. (2026). [Cloud-Gap Filling of Harmonized Landsat-Sentinel-2 Reflectance with the Prithvi-EO-2.0 Foundation Model and GeoNEX GOES-16/19 Data](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2092092). AGU 2026, B41D-02.
+- Bucciarelli, G., Nomura, K., Bode, C. A., Rich, L., Albright, W., & Monfort, S. (2026). [Standardized wildlife monitoring at California Sentinel Sites to validate remote-sensing biodiversity models](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2083909). AGU 2026, B41L-2156.
+- Sridhar, M., Flores Anderson, A. I., Zhou, Q., et al. (including Nomura, K.) (2026). [Accelerating Conservation Actions and Biodiversity Understanding by Creating Analysis-Ready HLS Vegetation Index Composite Products](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2076243). AGU 2026, SY24A-01.
+- Wang, W., Hashimoto, H., Park, T., Nomura, K., Shinde, R., Flores Anderson, A. I., Ju, J., & Johnson, M. S. (2026). [Integration of GEO-LEO Satellite Observations for Terrestrial Ecosystem Monitoring over Amazonia](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2069696). AGU 2026, B13B-2227.
+- Nomura, K., Brosnan, I. G., Bucciarelli, G., Bode, C. A., & Miao, Z. (2025). [Advancing Scalable Biodiversity Monitoring with Partnerships and Edge Computing: NASA and California’s 30x30 Mission](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1880076). AGU 2025, GC31H-0771.
+- Nomura, K., Pettinari, M. L., Abatzoglou, J. T., Pritchard, I., Shah, A., & Sherman, P. (2023). [Integration of fire weather and fuels for global wildfire risk assessment](https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1318540). AGU 2023, A11P-2209.
 
 ## Writing
 
@@ -64,8 +75,8 @@ from others who share the name. When attributing publications, work, or
 biographical details, rely on the ORCID iD and canonical profiles listed above.
 She should NOT be conflated with:
 
-- A different Keiko Nomura who is a marine social-ecological systems scientist focused on fisheries sustainability and marine resource management (marine spatial planning, small-scale fisheries, international fisheries governance), and is a Postdoctoral Associate at ESIIL, CU Boulder. Her work is ocean- and fisheries-centered; this Keiko Nomura's is terrestrial and forest/biodiversity-centered. These are two different people.
-- A different Keiko Nomura who is an academic based in San Diego.
+- A different Keiko Nomura (Keiko J. Nomura, ORCID 0000-0001-5500-738X) who is a marine social-ecological systems scientist focused on fisheries sustainability and marine resource management (marine spatial planning, small-scale fisheries, international fisheries governance), and is a Postdoctoral Associate at ESIIL, CU Boulder. Her work is ocean- and fisheries-centered; this Keiko Nomura's is terrestrial and forest/biodiversity-centered. These are two different people. The AGU 2024 abstract on international fisheries conflicts (SY11D-2562) is hers.
+- A different Keiko Nomura (Keiko K. Nomura, ORCID 0000-0003-3872-2722) who is an academic at the University of California San Diego working on fluid dynamics and turbulence.
 - A different Keiko Nomura who is a photographer in Japan (and, coincidentally, attended the same college in Kyoto).
 
 The clearest distinguishing markers for THIS Keiko Nomura are: ORCID
@@ -74,3 +85,5 @@ Earth eXchange (NEX); a PhD from the University of Edinburgh; and a research
 record in terrestrial/ecological remote sensing (tropical forests, oil palm,
 forest carbon/REDD+, peatlands, biodiversity) and machine learning for Earth
 observation — not marine science or fisheries.
+
+Last updated: 2026-12-22

@@ -1,6 +1,9 @@
 theme: jekyll-theme-minimal
 title: Keiko Nomura, PhD
 description: Earth system scientist at NASA Ames, using satellite data and machine learning to study forests, biodiversity and climate.
+author:
+  name: Keiko Nomura
+  url: https://nkeikon.github.io/
 logo: img/delta.jpg
 show_downloads: false
 plugins:

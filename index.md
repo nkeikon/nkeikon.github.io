@@ -7,20 +7,50 @@ title: Keiko Nomura - Earth System Scientist
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://nkeikon.github.io/#person",
   "name": "Keiko Nomura",
+  "honorificSuffix": "PhD",
   "url": "https://nkeikon.github.io/",
+  "image": "https://nkeikon.github.io/img/delta.jpg",
   "jobTitle": "Earth System Scientist",
+  "description": "Earth system scientist at NASA Ames Research Center (NASA Earth eXchange, NEX), working on terrestrial remote sensing, forests, biodiversity and geospatial AI.",
+  "disambiguatingDescription": "The Keiko Nomura with ORCID 0000-0002-5218-3414: terrestrial remote sensing and geospatial AI, NASA Ames / NEX, PhD from the University of Edinburgh. Not the marine and fisheries social-ecological scientist (ORCID 0000-0001-5500-738X) or the fluid dynamics researcher at UC San Diego (ORCID 0000-0003-3872-2722) of the same name.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0000-0002-5218-3414",
+    "url": "https://orcid.org/0000-0002-5218-3414"
+  },
   "affiliation": {
     "@type": "Organization",
-    "name": "NASA Ames Research Center"
+    "name": "NASA Ames Research Center",
+    "url": "https://www.nasa.gov/ames/"
   },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Edinburgh"
+  },
+  "knowsAbout": [
+    "Terrestrial remote sensing",
+    "Geospatial AI",
+    "Machine learning for Earth observation",
+    "Tropical forests",
+    "Oil palm mapping",
+    "Forest carbon and REDD+",
+    "Biodiversity",
+    "Google Earth Engine"
+  ],
+  "award": [
+    "NASA Ames Star of the Month, September 2026"
+  ],
   "sameAs": [
     "https://orcid.org/0000-0002-5218-3414",
-    "https://github.com/nkeikon",
-    "https://www.linkedin.com/in/keiko-nomura-0231891/",
-    "https://scholar.google.com/citations?user=4DG43OgAAAAJ&hl=en",
     "https://www.nasa.gov/people/keiko-nomura/",
-    "https://www.nasa.gov/general/nasa-ames-stars-of-the-month-september-2026/#hds-sidebar-nav-6"
+    "https://scholar.google.com/citations?user=4DG43OgAAAAJ&hl=en",
+    "https://www.wikidata.org/wiki/Q92647911",
+    "https://openalex.org/A5044347223",
+    "https://www.linkedin.com/in/keiko-nomura-0231891/",
+    "https://github.com/nkeikon"
   ]
 }
 </script>
@@ -30,7 +60,7 @@ Earth system scientist. From Kyoto 🇯🇵, studied in Edinburgh 🏴󠁧󠁢�
 ## Current work
 
 - Research scientist with the [NASA Earth eXchange (NEX)](https://www.nasa.gov/ames/earth-science/nex/) at NASA Ames Research Center ([NASA profile](https://www.nasa.gov/people/keiko-nomura/))
-- Co-lead of the Biodiversity and Ecological Conservation (BDEC) Virtual Center
+- Co-lead of the NASA Collaborative for Biodiversity Conservation
 - Principal investigator (PI) for NEX-GeoSI (geospatial superintelligence) and industry engagement lead
 
 ## Tools I developed
@@ -43,6 +73,18 @@ Lightweight command line viewers for geospatial data.
 **Demos:** [YouTube Playlist](https://www.youtube.com/watch?v=WXGoqKSUsx0&list=PLP9MNCMgJIHj6FvahJ6Tembp1rCyhLtR4&pp=sAgC)
 
 ## Publications
+
+### AGU abstracts
+
+- Shinde, R., Wang, W., Flores Anderson, A. I., Freitag, B., Herndon, K. E., Cherrington, E. A., **Nomura, K.**, Oduor, P., & Johnson, M. S. (2026). [Cloud-Gap Filling of Harmonized Landsat-Sentinel-2 Reflectance with the Prithvi-EO-2.0 Foundation Model and GeoNEX GOES-16/19 Data](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2092092). AGU 2026, B41D-02.
+- Bucciarelli, G., **Nomura, K.**, Bode, C. A., Rich, L., Albright, W., & Monfort, S. (2026). [Standardized wildlife monitoring at California Sentinel Sites to validate remote-sensing biodiversity models](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2083909). AGU 2026, B41L-2156.
+- Sridhar, M., Flores Anderson, A. I., Zhou, Q., et al. (including **Nomura, K.**) (2026). [Accelerating Conservation Actions and Biodiversity Understanding by Creating Analysis-Ready HLS Vegetation Index Composite Products](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2076243). AGU 2026, SY24A-01.
+- Wang, W., Hashimoto, H., Park, T., **Nomura, K.**, Shinde, R., Flores Anderson, A. I., Ju, J., & Johnson, M. S. (2026). [Integration of GEO-LEO Satellite Observations for Terrestrial Ecosystem Monitoring over Amazonia](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2069696). AGU 2026, B13B-2227.
+- **Nomura, K.**, Brosnan, I. G., Bucciarelli, G., Bode, C. A., & Miao, Z. (2025). [Advancing Scalable Biodiversity Monitoring with Partnerships and Edge Computing: NASA and California’s 30x30 Mission](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1880076). AGU 2025, GC31H-0771.
+- **Nomura, K.**, Pettinari, M. L., Abatzoglou, J. T., Pritchard, I., Shah, A., & Sherman, P. (2023). [Integration of fire weather and fuels for global wildfire risk assessment](https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1318540). AGU 2023, A11P-2209.
+
+### Papers, chapters and articles
+
 ["Cloud-based Remote Sensing with Google Earth Engine: Fundamentals and Applications" Chapter F5.1 Raster/Vector Conversions](https://www.eefabook.org/), 2023
 
 [Did the Covid-19 lockdown really boost bees and wildflowers in Scotland?](https://www.space-intelligence.com/2020/07/30/did-the-covid-19-lockdown-really-boost-bees-and-wildflowers-in-scotland/), Space Intelligence, 30 July 2020.
