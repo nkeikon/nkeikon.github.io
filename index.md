@@ -27,12 +27,11 @@ title: Keiko Nomura - Earth System Scientist
 
 Earth system scientist. From Kyoto 🇯🇵, studied in Edinburgh 🏴󠁧󠁢󠁳󠁣󠁴󠁿, now based in 🌉 California.
 
-I use satellite data, machine learning and geospatial analysis to study forests, biodiversity and climate risk, and to turn that science into tools people can use.
-
 ## Current work
 
 - Research scientist with the [NASA Earth eXchange (NEX)](https://www.nasa.gov/ames/earth-science/nex/) at NASA Ames Research Center ([NASA profile](https://www.nasa.gov/people/keiko-nomura/))
 - Co-lead of the Biodiversity and Ecological Conservation (BDEC) Virtual Center
+- Principal investigator (PI) for NEX-GeoSI (geospatial superintelligence) and industry engagement lead
 
 ## Tools I developed
 
@@ -64,7 +63,7 @@ Nomura, K., & Mitchard, E. (2018). [More Than Meets the Eye: Using Sentinel-2 to
 
 {% assign writing = site.pages | where_exp: "p", "p.path contains 'post/'" | where_exp: "p", "p.date" | sort: "date" | reverse %}
 {% for p in writing limit: 5 %}
-- [{{ p.title }}]({{ p.url | relative_url }}) ({{ p.date | date: "%B %Y" }})
+- [{{ p.title }}]({{ p.url | relative_url }}) ({% if p.original contains "linkedin.com" %}[LinkedIn, {{ p.date | date: "%B %-d, %Y" }}]({{ p.original }}){% else %}{{ p.date | date: "%B %-d, %Y" }}{% endif %})
 {%- endfor %}
 
 [All posts]({{ '/post/post.html' | relative_url }})
