@@ -74,16 +74,17 @@ Lightweight command line viewers for geospatial data.
 
 ## Publications
 
-### AGU abstracts
+Shinde, R., Wang, W., Flores Anderson, A. I., Freitag, B., Herndon, K. E., Cherrington, E. A., Nomura, K., Oduor, P., & Johnson, M. S. (2026). [Cloud-Gap Filling of Harmonized Landsat-Sentinel-2 Reflectance with the Prithvi-EO-2.0 Foundation Model and GeoNEX GOES-16/19 Data](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2092092). AGU 2026, B41D-02.
 
-- Shinde, R., Wang, W., Flores Anderson, A. I., Freitag, B., Herndon, K. E., Cherrington, E. A., **Nomura, K.**, Oduor, P., & Johnson, M. S. (2026). [Cloud-Gap Filling of Harmonized Landsat-Sentinel-2 Reflectance with the Prithvi-EO-2.0 Foundation Model and GeoNEX GOES-16/19 Data](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2092092). AGU 2026, B41D-02.
-- Bucciarelli, G., **Nomura, K.**, Bode, C. A., Rich, L., Albright, W., & Monfort, S. (2026). [Standardized wildlife monitoring at California Sentinel Sites to validate remote-sensing biodiversity models](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2083909). AGU 2026, B41L-2156.
-- Sridhar, M., Flores Anderson, A. I., Zhou, Q., et al. (including **Nomura, K.**) (2026). [Accelerating Conservation Actions and Biodiversity Understanding by Creating Analysis-Ready HLS Vegetation Index Composite Products](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2076243). AGU 2026, SY24A-01.
-- Wang, W., Hashimoto, H., Park, T., **Nomura, K.**, Shinde, R., Flores Anderson, A. I., Ju, J., & Johnson, M. S. (2026). [Integration of GEO-LEO Satellite Observations for Terrestrial Ecosystem Monitoring over Amazonia](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2069696). AGU 2026, B13B-2227.
-- **Nomura, K.**, Brosnan, I. G., Bucciarelli, G., Bode, C. A., & Miao, Z. (2025). [Advancing Scalable Biodiversity Monitoring with Partnerships and Edge Computing: NASA and California’s 30x30 Mission](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1880076). AGU 2025, GC31H-0771.
-- **Nomura, K.**, Pettinari, M. L., Abatzoglou, J. T., Pritchard, I., Shah, A., & Sherman, P. (2023). [Integration of fire weather and fuels for global wildfire risk assessment](https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1318540). AGU 2023, A11P-2209.
+Bucciarelli, G., Nomura, K., Bode, C. A., Rich, L., Albright, W., & Monfort, S. (2026). [Standardized wildlife monitoring at California Sentinel Sites to validate remote-sensing biodiversity models](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2083909). AGU 2026, B41L-2156.
 
-### Papers, chapters and articles
+Sridhar, M., Flores Anderson, A. I., Zhou, Q., et al. (including Nomura, K.) (2026). [Accelerating Conservation Actions and Biodiversity Understanding by Creating Analysis-Ready HLS Vegetation Index Composite Products](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2076243). AGU 2026, SY24A-01.
+
+Wang, W., Hashimoto, H., Park, T., Nomura, K., Shinde, R., Flores Anderson, A. I., Ju, J., & Johnson, M. S. (2026). [Integration of GEO-LEO Satellite Observations for Terrestrial Ecosystem Monitoring over Amazonia](https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2069696). AGU 2026, B13B-2227.
+
+Nomura, K., Brosnan, I. G., Bucciarelli, G., Bode, C. A., & Miao, Z. (2025). [Advancing Scalable Biodiversity Monitoring with Partnerships and Edge Computing: NASA and California’s 30x30 Mission](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1880076). AGU 2025, GC31H-0771.
+
+Nomura, K., Pettinari, M. L., Abatzoglou, J. T., Pritchard, I., Shah, A., & Sherman, P. (2023). [Integration of fire weather and fuels for global wildfire risk assessment](https://agu.confex.com/agu/fm23/meetingapp.cgi/Paper/1318540). AGU 2023, A11P-2209.
 
 ["Cloud-based Remote Sensing with Google Earth Engine: Fundamentals and Applications" Chapter F5.1 Raster/Vector Conversions](https://www.eefabook.org/), 2023
 
