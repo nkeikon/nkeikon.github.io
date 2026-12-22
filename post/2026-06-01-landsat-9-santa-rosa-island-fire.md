@@ -1,7 +1,6 @@
 ---
 title: "LANDSAT 9 captures Santa Rosa Island fire"
-date: 2026-06-01
-date_note: "Estimated from LinkedIn's relative timestamp ('1mo'); confirm exact date before publishing"
+date: 2026-05-18
 original: https://www.linkedin.com/posts/keiko-nomura-0231891_landsat-9-captured-the-burning-vegetation-activity-7462274139337220096-QMAG
 ---
 

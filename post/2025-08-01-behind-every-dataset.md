@@ -1,7 +1,6 @@
 ---
 title: "Behind every dataset"
-date: 2025-08-01
-date_note: "Estimated from LinkedIn's relative timestamp ('11mo'); confirm exact date before publishing"
+date: 2025-07-26
 original: https://www.linkedin.com/posts/keiko-nomura-0231891_if-youre-a-scientist-perhaps-in-remote-activity-7354923701370277888-dwQT
 ---
 

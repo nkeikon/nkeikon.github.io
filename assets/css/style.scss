@@ -9,3 +9,35 @@
     overflow-y: auto;
   }
 }
+
+header img {
+  height: auto;
+}
+
+iframe {
+  max-width: 100%;
+}
+
+section a small, section small a {
+  display: inline;
+}
+
+details {
+  margin: 0 0 20px;
+}
+
+summary {
+  color: #267CB9;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 720px) {
+  header img {
+    width: 160px;
+  }
+
+  header p.view {
+    margin-bottom: 8px;
+  }
+}

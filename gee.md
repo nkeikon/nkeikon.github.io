@@ -1,13 +1,7 @@
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-151917115-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-151917115-1');
-</script>
-
+---
+title: "Earth Engine coding tips"
+description: "Google Earth Engine coding tips by Keiko Nomura (not updated)."
+---
 # Top tips
 
 NOTE: I started to create these tutorials when I was a PhD student. I decided to continue, but it has nothing to do with my current affiliation/employer.

@@ -1,7 +1,6 @@
 ---
 title: "EMIT/ECOSTRESS annual team meeting and the Dutch Slough Tidal Marsh Restoration"
-date: 2025-10-01
-date_note: "Estimated from LinkedIn's relative timestamp ('9mo'); confirm exact date before publishing"
+date: 2025-09-19
 original: https://www.linkedin.com/posts/keiko-nomura-0231891_this-week-i-attended-the-emitecostreess-activity-7374935564229279744-Fclu
 ---
 

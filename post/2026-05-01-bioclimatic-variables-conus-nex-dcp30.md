@@ -1,7 +1,6 @@
 ---
 title: "New release: High-resolution bioclimatic variables for CONUS"
-date: 2026-05-01
-date_note: "Estimated from LinkedIn's relative timestamp ('2mo'); confirm exact date before publishing"
+date: 2026-04-28
 original: https://www.linkedin.com/posts/keiko-nomura-0231891_new-release-high-resolution-bioclimatic-activity-7455013060521615360-zsY6
 ---
 

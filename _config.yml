@@ -1,5 +1,17 @@
 theme: jekyll-theme-minimal
 title: Keiko Nomura, PhD
+description: Earth system scientist at NASA Ames, using satellite data and machine learning to study forests, biodiversity and climate.
 logo: img/delta.jpg
-# description: Mapping from the cloud with truth from the ground
 show_downloads: false
+plugins:
+  - jekyll-sitemap
+defaults:
+  # Saved copies of other sites' pages, and an empty page: keep out of the sitemap
+  - scope: {path: "OFF.html"}
+    values: {sitemap: false}
+  - scope: {path: "techN.html"}
+    values: {sitemap: false}
+  - scope: {path: "techN_files"}
+    values: {sitemap: false}
+  - scope: {path: "hotspot"}
+    values: {sitemap: false}

@@ -1,7 +1,7 @@
 ---
 title: "AI agent and earth science"
 date: 2026-07-17
-original: [https://www.linkedin.com/posts/keiko-nomura-0231891_if-youre-a-scientist-perhaps-in-remote-activity-7354923701370277888-dwQT](https://www.linkedin.com/posts/keiko-nomura-0231891_what-is-the-role-of-ai-or-an-ai-agent-in-share-7483925449308450816-bZuC/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAA0INsBVIO1f6nS_NkKqFh4Na1ZpoYo2fc)
+original: https://www.linkedin.com/posts/keiko-nomura-0231891_what-is-the-role-of-ai-or-an-ai-agent-in-share-7483925449308450816-bZuC/
 ---
 What is the role of AI, or an AI agent, in Earth Science? 
 

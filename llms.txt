@@ -45,6 +45,10 @@ women in machine learning for Earth observation (ML4EO) in 2021.
 - Nomura, K., Mitchard, E. T., Bowers, S. J., & Patenaude, G. (2019). "Missed carbon emissions from forests: comparing countries' estimates submitted to UNFCCC to biophysical estimates." *Environmental Research Letters*.
 - Nomura, K., & Mitchard, E. (2018). "More Than Meets the Eye: Using Sentinel-2 to Map Small Plantations in Complex Forest Landscapes." *Remote Sensing*.
 
+## Writing
+
+- [LinkedIn post archive](https://nkeikon.github.io/post/post.html) — posts on Earth science, satellite data and AI
+
 ## Tools developed
 
 - [viewtif](https://github.com/nkeikon/tifviewer) — command-line viewer for raster geospatial data

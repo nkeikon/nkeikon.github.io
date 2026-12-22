@@ -1,7 +1,6 @@
 ---
 title: "Continental, contiguous, conterminous US, and CONUS — clarified"
-date: 2026-01-01
-date_note: "Estimated from LinkedIn's relative timestamp ('6mo'); confirm exact date before publishing"
+date: 2025-12-16
 original: https://www.linkedin.com/posts/keiko-nomura-0231891_agu25-activity-7406797182634434560-SdTn
 ---
 

@@ -1,12 +1,7 @@
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-151917115-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-151917115-1');
-</script>
+---
+title: "FAQ: forest reference emission levels"
+description: "Questions and answers about comparing countries' forest emission estimates with satellite-based estimates."
+---
 <h3>FAQ</h3>
 <p>Frequently Asked Questions about our <a href="https://iopscience.iop.org/article/10.1088/1748-9326/aafc6b">paper</a> and <a href="https://redd.unfccc.int/fact-sheets/forest-reference-emission-levels.html">FREL/FRL</a></p>
 <p><strong>Question 1</strong>: What is FREL/FRL? What does it have to do with REDD+?</p>
@@ -22,14 +17,14 @@
 <p><a href = 'https://www.globalforestwatch.org/'>Global Forest Watch</a> recently released <a href = 'https://blog.globalforestwatch.org/data/new-plantations-map-sheds-light-on-complexities-of-deforestation?utm_campaign=gfw_map&utm_source=gfwtwitter&utm_medium=photo&utm_term=globalplantations_3_2019'>a plantations map</a>. You can use <a href='http://data.globalforestwatch.org/items/planted-forests'>their shapefile</a> to process the data. Below is an example of finding <a href='http://data.globalforestwatch.org/datasets/33451575fd3e440db27952ea456abb46_10'>a shapefile</a> from GFW.<p>
 
 <p><a title="" href="gfw.png" target="_blank" rel="noopener"><img style="display: block; margin-left: auto; margin-right: auto;" src="gfw.png" alt="step2"/></a></p>
-Our code (written in <a href='https://www.python.org/'>Python</a>) allows you to define forests according to your definition (minimum area and canopy cover, but not tree height). How did we do it? It was difficult (see <a href="https://cdn.iopscience.com/images/1748-9326/14/2/024015/Full/erlaafc6bf1_lr.jpg">here</a> and <a href="sp.png">here</a>). Before running the code, you need to save <a href="https://earthenginepartners.appspot.com/science-2013-global-forest/download_v1.6.html">GFC data</a> of the region of your interest in the directory.</p>
+Our code (written in <a href='https://www.python.org/'>Python</a>) allows you to define forests according to your definition (minimum area and canopy cover, but not tree height). How did we do it? It was difficult (see <a href="https://cdn.iopscience.com/images/1748-9326/14/2/024015/Full/erlaafc6bf1_lr.jpg">here</a>). Before running the code, you need to save <a href="https://earthenginepartners.appspot.com/science-2013-global-forest/download_v1.6.html">GFC data</a> of the region of your interest in the directory.</p>
 <p>Below is a step-by-step example:</p>
 <p style="padding-left: 30px;"><strong>Step 1</strong></p>
-<p style="padding-left: 30px;">Go to <a href="https://bitbucket.org/nkeikon/erl/">https://bitbucket.org/nkeikon/erl/</a>&nbsp;</p>
-<p style="padding-left: 30px;">Click 'Source' and 'process_gfw.py'</p>
+<p style="padding-left: 30px;">Go to the <a href="https://web.archive.org/web/20260113111739/https://bitbucket.org/nkeikon/erl/get/3d63e957c67e03038b9df0a0acc5c76902672cb8.zip">archived copy of the code</a> (zip) and unzip it</p>
+<p style="padding-left: 30px;">Open 'process_gfw.py'</p>
 <p style="padding-left: 30px;"><strong>Step 2</strong></p>
 <p style="padding-left: 30px;">Scroll down to line 314</p>
-<p><a title="Step 2" href="https://www.geos.ed.ac.uk/homes/s1683747/step2middle.png" target="_blank" rel="noopener"><img style="display: block; margin-left: auto; margin-right: auto;" src="step2.png" alt="step2"/></a></p>
+<p><a title="Step 2" href="step2.png" target="_blank" rel="noopener"><img style="display: block; margin-left: auto; margin-right: auto;" src="step2.png" alt="step2"/></a></p>
 <p style="padding-left: 30px;"><strong>Step 3</strong></p>
 <p style="padding-left: 30px;">Set parameters and file</p>
 <p><a title="Step 3" href="step3.png" target="_blank" rel="noopener"><strong><img style="display: block; margin-left: auto; margin-right: auto;" src="step3.png" alt="step3"/></strong></a></p>

@@ -1,7 +1,6 @@
 ---
 title: "AI agents' discoverability of knowledge and skills"
 date: 2026-06-24
-date_note: "Estimated from LinkedIn's relative timestamp ('1w'); confirm exact date before publishing"
 original: https://www.linkedin.com/posts/keiko-nomura-0231891_yesterday-i-had-an-interesting-discussion-activity-7475573624754774016-GnH-
 ---
 
