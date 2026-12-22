@@ -161,7 +161,7 @@ WIRED ["Missing Forests Are Messing With Climate Targets"](https://www.wired.com
 
 [Career Journeys of Women+ in Earth Engine: Abena Asare-Ansah, Dr. Lola Fatoyinbo & Dr. Keiko Nomura](https://www.youtube.com/watch?v=Tq75sLKkVyQ), Google Geo for Good Summit, 21 October 2020.
 
-["Space and Satellites Artist Residency – Work in Progress: Cécile Simonis,"](https://web.archive.org/web/20251208222359/https://www.designinformatics.org/event/space-and-satellites-artist-residency-work-in-progress-cecile-simonis/) Space Technology Thursday Talk, 11 June 2020.
+["Space and Satellites Artist Residency – Work in Progress: Cécile Simonis,"](https://archive.designinformatics.org/event/space-and-satellites-artist-residency-work-in-progress-cecile-simonis/) Space Technology Thursday Talk, 11 June 2020.
 
 ["Detecting palm oil plantation land use in Myanmar,"](https://web.archive.org/web/20250212034253/https://eodatascience.com/Newsroom/Detecting-palm-oil-plantation-land-use-in-Myanmar) EO Data Science, May 2020.
 
